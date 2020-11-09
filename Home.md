@@ -1,1 +1,1 @@
-Computer Science Codes is a repository used to push with useless code related to University assignments and related tasks. To me it's a big shame had pushed 228 commits over 3 years. I should have put this effort in something more usefull and memorable. 
+Computer Science Codes is a repository used to push my useless code related to University assignments and tasks. To me it's a big shame had pushed 228 commits over 3 years. I should have put this effort in something more usefull and memorable. 
